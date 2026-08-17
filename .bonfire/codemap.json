@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "root": "Y:\\git\\go-tasks-worker",
+  "builtAt": 1778069719004,
+  "summarizedAt": 1778069728410,
+  "tree": {
+    "path": "",
+    "name": ".",
+    "kind": "dir",
+    "skeleton": "2 dirs · 2 files · 1 .md, 1 .mod",
+    "children": [
+      {
+        "path": "README.md",
+        "name": "README.md",
+        "kind": "file",
+        "skeleton": "MD · 33 LOC · 528 B · \"nats-golang-worker\"",
+        "size": 528,
+        "mtime": 1778049506000,
+        "summary": "Describes a lightweight Golang worker utility for NATS JetStream featuring task management and consumer handling.",
+        "summarizedAt": 1778069721374
+      },
+      {
+        "path": "constants",
+        "name": "constants",
+        "kind": "dir",
+        "skeleton": "1 file · 1 .go",
+        "children": [
+          {
+            "path": "constants/constants.go",
+            "name": "constants.go",
+            "kind": "file",
+            "skeleton": "Go · 13 LOC · 221 B",
+            "size": 221,
+            "mtime": 1778049506000,
+            "summary": "Defines string constants for task statuses and a maximum age constant along with a task structure.",
+            "summarizedAt": 1778069722284
+          }
+        ],
+        "summary": "Constants: task status definitions and configuration limits for tasks.",
+        "summarizedAt": 1778069726096
+      },
+      {
+        "path": "go.mod",
+        "name": "go.mod",
+        "kind": "file",
+        "skeleton": "file · 9 LOC · 115 B",
+        "size": 115,
+        "mtime": 1778049506000,
+        "summary": "Defines the module path and required dependencies for the NATS worker application.",
+        "summarizedAt": 1778069720413
+      },
+      {
+        "path": "util",
+        "name": "util",
+        "kind": "dir",
+        "skeleton": "1 file · 1 .go",
+        "children": [
+          {
+            "path": "util/tasker.go",
+            "name": "tasker.go",
+            "kind": "file",
+            "skeleton": "Go · 305 LOC · 7.1 KB · exports: NewTasker, Start, Stop, CreateTask, Register, RegisterForever",
+            "size": 7308,
+            "mtime": 1778049506000,
+            "summary": "Provides utilities for managing NATS JetStream tasks, including creating, subscribing, and updating tasks via message streams and key-value store.",
+            "summarizedAt": 1778069725191
+          }
+        ],
+        "summary": "Tasker utilities: managing NATS JetStream tasks, including creation, subscriptions, and updates.",
+        "summarizedAt": 1778069727245
+      }
+    ],
+    "summary": "Project structure: task status constants; NATS JetStream task utilities; general worker application setup.",
+    "summarizedAt": 1778069728410
+  }
+}
